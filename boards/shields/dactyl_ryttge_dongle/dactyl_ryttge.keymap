@@ -20,9 +20,9 @@
  * Main body: Charybdis 4x6 block per half, plus A B C D placeholders on the
  * extra keys under the ring and middle columns.
  * Left thumb cluster (positions 1-9 on the 3x3 grid, 0 under 9):
- *   1 ALT   2 SPACE  3 fkeys (&to 5; on the fkeys layer &to 0)
+ *   1 ALT   2 SPACE  3 NAV (hold nav, tap sticky func)
  *   4 RALT  5 GUI    6 BACKSPACE
- *   7 NAV (hold nav, tap sticky func)  8 ENTER  9 DEL
+ *   7 fkeys (&to 5; on the fkeys layer &to 0)  8 ENTER  9 DEL
  *   0 CAPS
  * Right thumb cluster (left to right, top to bottom):
  *   1 func (sticky)  2 fkeys (&to 5; on the fkeys layer &to 0)  3 NAV (hold)
@@ -49,9 +49,9 @@
               // extra keys under ring/middle: left ring, left middle, right middle, right ring
                                                       &kp NON_US_BACKSLASH  &kp RBKT                                                                                                   &kp BACKSPACE              &kp ENTER
               // left thumb cluster (3x3 grid plus one key under the last column)
-              &kp LALT            &kp SPACE           &to 5
+              &kp LALT            &kp SPACE           &my_lt 3 4
               &kp RALT            &kp LGUI            &kp BACKSPACE
-              &my_lt 3 4          &kp ENTER           &kp DEL
+              &to 5               &kp ENTER           &kp DEL
                                                       &kp CAPS
               // right thumb cluster (3 rows x 3), left to right as on the board
               &sl 4               &to 5               &mo 3
@@ -154,9 +154,9 @@
               // extra keys under ring/middle: left ring, left middle, right middle, right ring
                                                       &trans              &trans                                                                                                  &trans              &trans
               // left thumb cluster (3x3 grid plus one key under the last column)
-              &trans              &trans              &to 0
               &trans              &trans              &trans
               &trans              &trans              &trans
+              &to 0               &trans              &trans
                                                       &trans
               // right thumb cluster (3 rows x 3), left to right as on the board
               &trans              &to 0               &trans
