@@ -47,7 +47,7 @@
               &kp LSHIFT          &kp A               &kp S               &kp D               &kp F               &kp G                   &kp H               &kp J               &kp K               &kp L               &kp SEMICOLON       &kp SINGLE_QUOTE
               &kp LCTRL           &kp Z               &kp X               &kp C               &kp V               &kp B                   &kp N               &kp M               &kp COMMA           &kp PERIOD          &kp SLASH           &kp BACKSLASH
               // extra keys under ring/middle: left ring, left middle, right middle, right ring
-                                                      &kp NON_US_BACKSLASH  &kp RBKT                                                                                                   &kp BACKSPACE              &kp ENTER
+                                                      &kp NON_US_BACKSLASH  &kp RBKT                                                                                                   &kp BACKSPACE              &kp EQUAL
               // left thumb cluster (3x3 grid plus one key under the last column)
               &kp LALT            &kp SPACE           &my_lt 3 4
               &kp RALT            &kp LGUI            &kp BACKSPACE
